@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.header {
+  background-color: #1e293b;
+  color: white;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand h1 {
+  font-size: 22px;
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #334155;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.nav-btn.active {
+  background-color: #2563eb;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h2 {
+  margin-bottom: 16px;
+}
+
+input,
+textarea,
+select {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.primary {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: white;
+}
+
+.btn.danger {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  color: white;
+}
+
+.empty {
+  text-align: center;
+  color: #64748b;
+  margin-top: 24px;
+}
+
+@media (max-width: 600px) {
+  .brand h1 {
+    font-size: 18px;
+  }
+}
